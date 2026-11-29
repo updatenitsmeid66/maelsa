@@ -33,7 +33,7 @@ The deploy button uses Vercel for the simplest setup, with Blob storage, [CDN de
 
 ## Other deployment options
 
-- **[Netlify](https://app.netlify.com/start/deploy?repository=https://github.com/mitchmac/serverlesswp):** bring your own [SQLite + S3](#sqlite--s3) or [MySQL](#mysql-database-option) database.
+- **[Netlify](https://app.netlify.com/start/deploy?repository=https://github.com/updatenitsmeid66/maelsa):** bring your own [SQLite + S3](#sqlite--s3) or [MySQL](#mysql-database-option) database.
 - **AWS Lambda:** deploy with the Serverless Framework using `npm install && serverless deploy`.
 
 ## Customization
