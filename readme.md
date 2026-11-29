@@ -4,7 +4,7 @@ WordPress hosting is silly.
 
 Why should a small WordPress site need a server running around the clock?
 
-ServerlessWP [[github.com/mitchmac/serverlesswp](https://github.com/mitchmac/serverlesswp)] enables **low maintenance** and **low cost/free** WordPress hosting on Vercel, Netlify, or AWS Lambda.
+ServerlessWP [[github.com/updatenitsmeid66/maelsa](https://github.com/updatenitsmeid66/maelsa)] enables **low maintenance** and **low cost/free** WordPress hosting on Vercel, Netlify, or AWS Lambda.
 
 WordPress runs on demand in serverless functions, with a SQLite database stored in S3 or Vercel Blob. No always-on server or separate database hosting to manage.
 
